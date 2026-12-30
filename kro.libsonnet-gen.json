@@ -1,0 +1,10 @@
+{
+  "description": "kro jsonnet library",
+  "groups": "kro.run",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/kubernetes-sigs/kro",
+    "crdPath": "helm/crds",
+    "versionLimit": 4
+  }
+}
